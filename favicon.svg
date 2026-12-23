@@ -1,10 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-  <defs>
-    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#2563eb;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#1d4ed8;stop-opacity:1" />
-    </linearGradient>
-  </defs>
-  <circle cx="50" cy="50" r="45" fill="url(#grad)"/>
-  <text x="50" y="68" font-family="Arial, sans-serif" font-size="50" font-weight="bold" fill="white" text-anchor="middle">G</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 140">
+  <path fill="#c9a24a" d="M60 4.5 112 18.2v48.4c0 28.6-20.4 52.4-52 68.9C28.4 119 8 95.2 8 66.6V18.2L60 4.5z"/>
+  <path fill="#1a3148" d="M60 12.2 104.2 23.6v42.2c0 24.4-17.2 45.2-44.2 59.6C33 110.9 15.8 90.2 15.8 65.8V23.6L60 12.2z"/>
+  <path fill="none" stroke="#7ea36a" stroke-width="3" d="M60 20.2 96.6 29.4v34.4c0 19.4-13.6 36.2-36.6 48.4C37 99.9 23.4 83.2 23.4 63.8V29.4L60 20.2z"/>
+  <text x="60" y="78" text-anchor="middle" fill="#f3e2b0" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="700">G</text>
 </svg>

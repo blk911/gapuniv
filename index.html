@@ -3,225 +3,409 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gap University | Find Your Footing</title>
-    <meta name="description" content="Gap University helps young adults 17-23 discover their path. Discovery sessions, small cohorts, and 1:1 mentorship in Castle Rock, Colorado.">
-    
-    <!-- Open Graph / Social -->
+    <title>GAP University | Get a Plan</title>
+    <meta name="description" content="Superintelligence is here. GAP University helps you get a plan — for yourself, your family, and your future. Spring cohorts in Lone Tree and Castle Pines, Colorado.">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://blk911.github.io/gapuniv/">
-    <meta property="og:title" content="Gap University | Find Your Footing">
-    <meta property="og:description" content="Helping young adults 17-23 discover their path through discovery sessions, small cohorts, and personal mentorship.">
-    <meta property="og:image" content="https://blk911.github.io/gapuniv/og-image.png">
-    
-    <!-- Twitter -->
+    <meta property="og:url" content="https://gapuniv.com/">
+    <meta property="og:title" content="GAP University | Get a Plan">
+    <meta property="og:description" content="Superintelligence is here, don't have a plan? Get a Plan. Spring in-person cohorts in Lone Tree and Castle Pines.">
+    <meta property="og:image" content="https://gapuniv.com/og-image.png">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Gap University | Find Your Footing">
-    <meta name="twitter:description" content="Helping young adults 17-23 discover their path through discovery sessions, small cohorts, and personal mentorship.">
-    
-    <!-- Favicon -->
+    <meta name="twitter:title" content="GAP University | Get a Plan">
+    <meta name="twitter:description" content="Superintelligence is here, don't have a plan? Get a Plan.">
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
-    <link rel="apple-touch-icon" href="apple-touch-icon.png">
-    
-    <!-- Preconnect for performance -->
+    <link rel="apple-touch-icon" href="assets/gap-shield.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <!-- Skip link for accessibility -->
     <a href="#main" class="skip-link">Skip to main content</a>
-    
-    <header class="header">
-        <div class="container">
-            <a href="#" class="logo">Gap University</a>
+
+    <header class="topbar">
+        <div class="wrap topbar-inner">
+            <a href="#top" class="brand-mini">
+                <img src="assets/gap-shield.svg" alt="" width="22" height="26">
+                <span>GAP University</span>
+            </a>
+            <button type="button" class="btn btn-gold btn-sm" data-open-modal>Get Early Access</button>
         </div>
     </header>
 
     <main id="main">
-        <!-- Hero Section -->
-        <section class="hero" aria-labelledby="hero-heading">
-            <div class="container">
-                <h1 id="hero-heading">Find Your Slot.<br>Find Your Footing.</h1>
-                <p class="hero-subtitle">You're not behind. You're not broken. You just haven't found <em>your</em> thing yet.</p>
-                <a href="#signup" class="btn btn-primary btn-large">Get Started Free</a>
+        <section class="hero" id="top" aria-labelledby="hero-statement">
+            <div class="wrap hero-inner">
+                <p class="hero-kicker" id="hero-statement">Superintelligence is here, don't have a plan?</p>
+                <div class="lockup">
+                    <img class="lockup-shield" src="assets/gap-shield.svg" alt="" width="52" height="60">
+                    <h1>GAP University</h1>
+                    <img class="lockup-shield" src="assets/gap-shield.svg" alt="" width="52" height="60">
+                </div>
+                <p class="tagline">Get a Plan.</p>
+                <ul class="for-lines">
+                    <li>For yourself.</li>
+                    <li>For your family.</li>
+                    <li>For your future.</li>
+                </ul>
+                <div class="hero-actions">
+                    <a href="#program" class="btn btn-navy">See the Program</a>
+                    <button type="button" class="btn btn-gold" data-open-modal>Get Early Access</button>
+                </div>
+                <p class="location-cue">
+                    <span class="cue-label">Spring in person</span>
+                    <span class="cue-place">Lone Tree</span>
+                    <span class="cue-dot" aria-hidden="true">·</span>
+                    <span class="cue-place">Castle Pines</span>
+                </p>
             </div>
         </section>
 
-        <!-- Who It's For -->
-        <section class="who-section" aria-labelledby="who-heading">
-            <div class="container">
-                <h2 id="who-heading">Who This Is For</h2>
-                <div class="who-grid">
-                    <div class="who-card">
-                        <div class="who-icon" aria-hidden="true">🎓</div>
-                        <h3>Young Adults (17-23)</h3>
-                        <p>About to graduate, recently graduated, or somewhere in between. Creative, curious, but not quite sure what's next. Traditional paths don't feel right, and that's okay.</p>
+        <section class="program" id="program" aria-labelledby="program-heading">
+            <div class="wrap">
+                <div class="program-head">
+                    <div>
+                        <p class="eyebrow">The program</p>
+                        <h2 id="program-heading">Eight stages. One plan.</h2>
                     </div>
-                    <div class="who-card">
-                        <div class="who-icon" aria-hidden="true">💙</div>
-                        <h3>Parents</h3>
-                        <p>You see your kid's potential. You want to help but don't know how. We get it—and we're here to help them find their own way, not force someone else's path.</p>
+                    <div class="program-tools">
+                        <button type="button" class="text-btn" id="overview-toggle" aria-expanded="false" aria-controls="stage-overview">Quick overview</button>
+                        <p class="stage-count" id="stage-count">1 of 8</p>
                     </div>
+                </div>
+
+                <ol class="stage-overview" id="stage-overview" hidden>
+                    <li><button type="button" data-stage="0"><span>01</span> Weeks 1–2 · Stuck Is a Lie</button></li>
+                    <li><button type="button" data-stage="1"><span>02</span> Weeks 3–4 · The Mirror and the Mask</button></li>
+                    <li><button type="button" data-stage="2"><span>03</span> Weeks 5–7 · Your Self &amp; Relating</button></li>
+                    <li><button type="button" data-stage="3"><span>04</span> Week 8 · Love or Fear</button></li>
+                    <li><button type="button" data-stage="4"><span>05</span> Phase 2 · The Idea Forum</button></li>
+                    <li><button type="button" data-stage="5"><span>06</span> Phase 2 · Setup for Execute</button></li>
+                    <li><button type="button" data-stage="6"><span>07</span> Phase 3 · Execute</button></li>
+                    <li><button type="button" data-stage="7"><span>08</span> Solving for X</button></li>
+                </ol>
+
+                <div class="explorer">
+                    <div class="stage-rail" role="tablist" aria-label="Program stages">
+                        <button type="button" role="tab" id="tab-0" aria-controls="stage-0" aria-selected="true" data-stage="0">1 · Wk 1–2</button>
+                        <button type="button" role="tab" id="tab-1" aria-controls="stage-1" aria-selected="false" data-stage="1">2 · Wk 3–4</button>
+                        <button type="button" role="tab" id="tab-2" aria-controls="stage-2" aria-selected="false" data-stage="2">3 · Wk 5–7</button>
+                        <button type="button" role="tab" id="tab-3" aria-controls="stage-3" aria-selected="false" data-stage="3">4 · Wk 8</button>
+                        <button type="button" role="tab" id="tab-4" aria-controls="stage-4" aria-selected="false" data-stage="4">5 · Idea Forum</button>
+                        <button type="button" role="tab" id="tab-5" aria-controls="stage-5" aria-selected="false" data-stage="5">6 · Execute Setup</button>
+                        <button type="button" role="tab" id="tab-6" aria-controls="stage-6" aria-selected="false" data-stage="6">7 · Execute</button>
+                        <button type="button" role="tab" id="tab-7" aria-controls="stage-7" aria-selected="false" data-stage="7">8 · Solving for X</button>
+                    </div>
+
+                    <div class="stage-panels">
+                        <article class="stage" id="stage-0" role="tabpanel" aria-labelledby="tab-0">
+                            <p class="phase">Weeks 1–2 · Phase 1 — Discover You</p>
+                            <p class="phase-line">“You can't build a life if you haven't met yourself.”</p>
+                            <h3>Stuck Is a Lie</h3>
+                            <p class="stage-quote">You're not lost. You're paused before the pivot.</p>
+                            <ol class="lessons">
+                                <li>
+                                    <h4><span>1</span> The Myth of “I Don't Know”</h4>
+                                    <p>“I don't know” = “I haven't asked myself hard enough.”</p>
+                                    <p class="activity"><strong>Activity.</strong> Group reflection + journaling: “What would I do if I wasn't scared?”</p>
+                                </li>
+                                <li>
+                                    <h4><span>2</span> Begin Uncovering Your Drivers</h4>
+                                    <p>What's pulling you forward? What's holding you back?</p>
+                                    <p class="activity"><strong>Assignment.</strong> Audio journal — “Where am I stuck?”</p>
+                                </li>
+                            </ol>
+                        </article>
+
+                        <article class="stage" id="stage-1" role="tabpanel" aria-labelledby="tab-1" hidden>
+                            <p class="phase">Weeks 3–4 · Phase 1 — Discover You</p>
+                            <p class="phase-line">“You can't build a life if you haven't met yourself.”</p>
+                            <h3>The Mirror and the Mask</h3>
+                            <p class="stage-quote">Who you perform vs. who you are when no one's watching.</p>
+                            <ol class="lessons">
+                                <li>
+                                    <h4><span>3</span> Identity Layer Peel-Back</h4>
+                                    <p>Life map through labels, roles, projections.</p>
+                                    <p class="activity"><strong>Prompt.</strong> “What parts of me have I hidden, and why?”</p>
+                                </li>
+                                <li>
+                                    <h4><span>4</span> Stories and Reflections</h4>
+                                    <p>Interview: “How do others describe me?”</p>
+                                    <p class="activity"><strong>Activity.</strong> Create a self-portrait — written, visual, or spoken — no filters.</p>
+                                </li>
+                            </ol>
+                        </article>
+
+                        <article class="stage" id="stage-2" role="tabpanel" aria-labelledby="tab-2" hidden>
+                            <p class="phase">Weeks 5–7 · Phase 1 — Discover You</p>
+                            <p class="phase-line">“You can't build a life if you haven't met yourself.”</p>
+                            <h3>Your Self, Relationships and Relating Skills</h3>
+                            <p class="stage-quote">If you abandon yourself, nothing else works.</p>
+                            <p class="intro">Before you can find your path, you must know Your Self — your loves, your passions, your fears, your conflict resolution patterns, and your core values. With no skills, there can be no success in life.</p>
+                            <ol class="lessons">
+                                <li>
+                                    <h4><span>5</span> What Is Love (Really)?</h4>
+                                    <p>Love ≠ approval. Love = integrity.</p>
+                                    <p class="activity"><strong>Prompt.</strong> “When did I last betray myself to keep the peace?”</p>
+                                </li>
+                                <li>
+                                    <h4><span>6</span> F.A.C.E.D. by Ego</h4>
+                                    <p>These are the moves your ego makes when it feels threatened — and they've been running your life more than you think.</p>
+                                    <p class="activity"><strong>Activity.</strong> Build your personal ego map, spot your default pattern, and practice interrupting it with awareness.</p>
+                                </li>
+                                <li>
+                                    <h4><span>7</span> Boundaries &amp; Integrity</h4>
+                                    <p>Define your Non-Negotiables.</p>
+                                    <p class="activity"><strong>Activity.</strong> Begin writing your Relationship Manifesto and share it with the group.</p>
+                                </li>
+                            </ol>
+                        </article>
+
+                        <article class="stage" id="stage-3" role="tabpanel" aria-labelledby="tab-3" hidden>
+                            <p class="phase">Week 8 · Phase 1 — Discover You</p>
+                            <p class="phase-line">“You can't build a life if you haven't met yourself.”</p>
+                            <h3>Love or Fear — Life's Choice</h3>
+                            <p class="stage-quote">Every choice is a vote: love or fear.</p>
+                            <ol class="lessons">
+                                <li>
+                                    <h4><span>8</span> Preparing for What's Next</h4>
+                                    <p>Build your Fear Map.</p>
+                                    <p class="activity"><strong>Reflect.</strong> “If fear wasn't running me, what would I choose now?”</p>
+                                </li>
+                            </ol>
+                        </article>
+
+                        <article class="stage" id="stage-4" role="tabpanel" aria-labelledby="tab-4" hidden>
+                            <p class="phase">Phase 2 · Part 1 · Phase 2 — What's Next</p>
+                            <p class="phase-line">“You've dug deep. Now it's time to build forward.”</p>
+                            <h3>The Idea Forum</h3>
+                            <p class="stage-quote">What Did You Find in YOU?</p>
+                            <p class="intro">This isn't a brainstorm. This is a truth-storm. We're not pitching business ideas. We're pulling from real discoveries — passions, themes, frustrations, sparks — all found in Phase 1.</p>
+                            <ol class="lessons">
+                                <li>
+                                    <h4>Step 1: Personal Revelation</h4>
+                                    <p>Each student shares what they found inside themselves:</p>
+                                    <ul>
+                                        <li>Passions, interests, and patterns</li>
+                                        <li>Creative desires and frustrations worth transforming</li>
+                                        <li>Something that just won't leave them alone</li>
+                                        <li>The role of technology — especially AI — in shaping their next chapter</li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <h4>Step 2: Group Curiosity</h4>
+                                    <p>No feedback. Only curiosity and inquiry. “When you said ___, I felt ___.” “What if this part is the beginning of something real?” This continues until the energy ends. No time limit. No rushing.</p>
+                                    <p class="activity"><strong>Goal.</strong> Ideas emerge, some gain traction. Students begin gravitating toward shared missions or energies.</p>
+                                </li>
+                            </ol>
+                        </article>
+
+                        <article class="stage" id="stage-5" role="tabpanel" aria-labelledby="tab-5" hidden>
+                            <p class="phase">Phase 2 · Part 2 · Phase 2 — What's Next</p>
+                            <p class="phase-line">“You've dug deep. Now it's time to build forward.”</p>
+                            <h3>Setup for Execute</h3>
+                            <p class="stage-quote">Welcome to the Fire</p>
+                            <p class="intro">This is life. And at times, all life gives you is LEMON. Which means you get to make a zhit ton of lemonade. And every glass is bon appétit.</p>
+                            <ol class="lessons">
+                                <li>
+                                    <h4>Step 1: The Call to Reality</h4>
+                                    <p>“You're getting away from your parents. But you don't get away alone and survive. So here's the question — what are the best ideas this group of YOU can actually pull off... together?” This isn't about dreams. It's about durable systems. Structures. Projects. Movements.</p>
+                                </li>
+                                <li>
+                                    <h4>Step 2: Winnowing the Wall</h4>
+                                    <p>From infinite to intentional. Each person picks 2–3 ideas they would build for real. No “maybes” — only “hell yes” or “nah”. Narrow to 3–5 viable, high-energy ideas.</p>
+                                </li>
+                                <li>
+                                    <h4>Step 3: Visioning Circles</h4>
+                                    <p>Gather around the top ideas. No pitching. Just visioning: “What could this become?”, “How would this serve the team?”, “What's missing?” Students move between circles and choose where they feel most called.</p>
+                                </li>
+                                <li>
+                                    <h4>Step 4: Team Lock-In + Charter Writing</h4>
+                                    <p>Pick your team. Own your outcome. Each team writes a simple Project Charter: What are we building? Why does it matter? What does success look like in 6–8 weeks?</p>
+                                </li>
+                                <li>
+                                    <h4>Step 5: Mentor Reveal — You as “VC”</h4>
+                                    <p>“I don't fund ideas. I fund people.” You show up as mentor, connector, and potential backer. Ask tough questions. Offer a resource, connection, or pushback.</p>
+                                </li>
+                            </ol>
+                        </article>
+
+                        <article class="stage" id="stage-6" role="tabpanel" aria-labelledby="tab-6" hidden>
+                            <p class="phase">Phase 3 · Execute</p>
+                            <p class="phase-line">“You've formed your team. You've claimed your mission. Now build something real — together.”</p>
+                            <h3>Execution Process</h3>
+                            <p class="stage-quote">From idea to reality</p>
+                            <ol class="lessons compact-lessons">
+                                <li>
+                                    <h4><span>1</span> Product &amp; Service Clarity</h4>
+                                    <ul>
+                                        <li>What problem are you solving — exactly?</li>
+                                        <li>Who are you solving it for, and why does it matter to them now?</li>
+                                        <li>What part of the product delivers the value? What's noise?</li>
+                                        <li>Can you describe your offer in one compelling sentence — in your customer's language?</li>
+                                        <li>Have you built and tested the simplest version that delivers the outcome?</li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <h4><span>2</span> Target User Discovery</h4>
+                                    <ul>
+                                        <li>Who is your ideal early adopter? Be specific.</li>
+                                        <li>What workaround are they using today?</li>
+                                        <li>What pain are they escaping, or outcome are they chasing?</li>
+                                        <li>What do they already pay for — and how do you become essential?</li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <h4><span>3</span> MVP &amp; Assumption Testing</h4>
+                                    <ul>
+                                        <li>What's your riskiest assumption right now?</li>
+                                        <li>Have you tested it with a real person?</li>
+                                        <li>What is the smallest experiment that will prove or disprove your current idea?</li>
+                                        <li>Can you deliver the value without building the product?</li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <h4><span>4</span> Value Proposition &amp; Differentiation</h4>
+                                    <ul>
+                                        <li>What is the emotional and practical before-during-after journey of your customer?</li>
+                                        <li>What is your “hell yes” moment — the thing that makes people commit or stay?</li>
+                                        <li>What makes your product different in a way that matters?</li>
+                                        <li>Why would someone quit using you after two weeks?</li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <h4><span>5</span> Revenue Mechanics</h4>
+                                    <ul>
+                                        <li>Where is the first dollar coming from?</li>
+                                        <li>How are you capturing value (one-time, recurring, subscription, usage-based)?</li>
+                                        <li>What is the path to profitability?</li>
+                                        <li>What pricing and packaging experiments have you tried?</li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <h4><span>6</span> Systems &amp; Feedback Loops</h4>
+                                    <ul>
+                                        <li>What are your 3 key metrics right now?</li>
+                                        <li>What system are you using to track progress?</li>
+                                        <li>What is the biggest operational bottleneck?</li>
+                                        <li>What feedback have you ignored or delayed acting on?</li>
+                                    </ul>
+                                </li>
+                            </ol>
+                        </article>
+
+                        <article class="stage" id="stage-7" role="tabpanel" aria-labelledby="tab-7" hidden>
+                            <p class="phase">Solving for X · The Entrepreneur's Real Dilemma</p>
+                            <p class="phase-line">“The 20% you didn't see coming is what will define you.”</p>
+                            <h3>Obstacles</h3>
+                            <p class="stage-quote">Solving for the unexpected</p>
+                            <p class="intro">You strategized. You prepared. You made a plan. And you actually did most of it right — you're ahead of the game. You know 80% of what's needed. But the real challenge? The 20% you didn't see coming. It's what we call: Solving for X.</p>
+                            <ol class="lessons">
+                                <li>
+                                    <h4>A. Solving for “X”</h4>
+                                    <p>“X” is the unpredictable. The uncomfortable. The underestimated: a mental block, a market twist you didn't foresee, a broken system you were sure would work. “Solving for X” is where your edge begins.</p>
+                                    <ul>
+                                        <li>Vision meets your limits</li>
+                                        <li>Fear meets your creativity</li>
+                                        <li>Drive meets the wall</li>
+                                        <li>Creativity expands exponentially</li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <h4>B. Choose Your Path</h4>
+                                    <p>Every founder reaches a point of friction — and then a fork in the road. You are always choosing: I CAN or I CANNOT.</p>
+                                    <ul>
+                                        <li>I CAN → growth, insight, traction</li>
+                                        <li>I CANNOT → excuses, retreat, and a slow stall-out</li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <h4>C. Mentor Prompts</h4>
+                                    <p>Help them spot and name their current obstacle — and face it directly.</p>
+                                    <ul>
+                                        <li>What's your “X” right now?</li>
+                                        <li>What's the task or topic that brings up tension or hesitation?</li>
+                                        <li>What action or conversation are you avoiding?</li>
+                                        <li>What would you do if this obstacle never went away?</li>
+                                        <li>Who's already solved this — and what can you learn from them?</li>
+                                    </ul>
+                                    <p class="activity"><strong>Note.</strong> We are here to Solve for X — because that's the path to real success.</p>
+                                </li>
+                            </ol>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="stage-nav">
+                    <button type="button" class="btn btn-ghost" id="stage-prev" disabled>Previous</button>
+                    <button type="button" class="btn btn-navy" id="stage-next">Next stage</button>
                 </div>
             </div>
         </section>
 
-        <!-- Free AI Talk Event -->
-        <section class="event-section" aria-labelledby="event-heading">
-            <div class="container">
-                <div class="event-badge">Free Brown Bag Lunch</div>
-                <h2 id="event-heading">AI: Artificial Intelligence 101</h2>
-                <p class="event-tagline">There's Nothing to Lose and Everything to Gain</p>
-                <p class="event-byol">Bring your own brown bag lunch!</p>
-                <div class="event-details">
-                    <div class="event-detail">
-                        <span class="event-label">Where</span>
-                        <span class="event-value">Castle Pines Library</span>
-                    </div>
-                    <div class="event-detail">
-                        <span class="event-label">When</span>
-                        <!-- ============================================
-                             EDIT HERE: Update event date/time when confirmed
-                             Current: Monday, November 30, 2026 · 12:00 noon
-                             Status: TENTATIVE - details to be confirmed
-                             ============================================ -->
-                        <span class="event-value event-date">Mon, Nov 30, 2026<br>12:00 noon <span class="tentative">(tentative)</span></span>
-                    </div>
-                    <div class="event-detail">
-                        <span class="event-label">Duration</span>
-                        <span class="event-value">1 hour</span>
-                    </div>
-                    <div class="event-detail">
-                        <span class="event-label">Cost</span>
-                        <span class="event-value">FREE</span>
-                    </div>
+        <section class="bottom-strip" aria-labelledby="bottom-heading">
+            <div class="wrap bottom-inner">
+                <div>
+                    <p class="eyebrow">Spring cohorts</p>
+                    <h2 id="bottom-heading">Lone Tree &amp; Castle Pines</h2>
+                    <p>Two in-person groups. Same program. Request the times and dates.</p>
                 </div>
-                <p class="event-tentative-note">* Date and time tentative — details to be confirmed</p>
-                <a href="#signup" class="btn btn-secondary">Reserve Your Spot</a>
-            </div>
-        </section>
-
-        <!-- What We Offer -->
-        <section class="offerings-section" aria-labelledby="offerings-heading">
-            <div class="container">
-                <h2 id="offerings-heading">What Gap University Offers</h2>
-                <div class="offerings-grid">
-                    <div class="offering-card">
-                        <h3>Discovery Sessions</h3>
-                        <p>Uncover what truly drives you. Not career tests—real conversations that reveal your deepest passions and what makes you come alive.</p>
-                    </div>
-                    <div class="offering-card">
-                        <h3>Small Cohort Experience</h3>
-                        <p>Learn alongside others on similar journeys. Small groups mean real connection, honest feedback, and a community that gets it.</p>
-                    </div>
-                    <div class="offering-card">
-                        <h3>1:1 Mentorship</h3>
-                        <p>Personal guidance from someone who's genuinely invested in helping you find your path—not just pushing you toward a job title.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- About Spencer -->
-        <section class="about-section" aria-labelledby="about-heading">
-            <div class="container">
-                <h2 id="about-heading">Meet Spencer</h2>
-                <div class="about-content">
-                    <div class="about-text">
-                        <!-- ============================================
-                             EDIT HERE: Replace placeholder bio below
-                             ============================================ -->
-                        <p><strong>Spencer Wendt</strong> is the founder of Gap University, based in Castle Rock, Colorado. With a gift for drawing out people's deepest passions and desires, Spencer has helped countless young adults discover what truly matters to them.</p>
-                        <p>His approach isn't about fitting you into a box or following someone else's playbook. It's about honest conversation, real listening, and helping you uncover what's already there—waiting to be discovered.</p>
-                        <!-- END EDITABLE BIO -->
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Sign Up Form -->
-        <section class="signup-section" id="signup" aria-labelledby="signup-heading">
-            <div class="container">
-                <h2 id="signup-heading">Let's Talk</h2>
-                <p class="signup-intro">Ready to explore? Drop your info and we'll be in touch. No pressure, no sales pitch—just a conversation.</p>
-                
-                <form id="signup-form" class="signup-form" action="#" method="POST">
-                    <div class="form-group">
-                        <label for="name">Name <span class="required">*</span></label>
-                        <input type="text" id="name" name="name" required autocomplete="name">
-                    </div>
-                    
-                    <div class="form-group">
-                        <label for="email">Email <span class="required">*</span></label>
-                        <input type="email" id="email" name="email" required autocomplete="email">
-                    </div>
-                    
-                    <div class="form-group">
-                        <label for="phone">Phone <span class="optional">(optional)</span></label>
-                        <input type="tel" id="phone" name="phone" autocomplete="tel">
-                    </div>
-                    
-                    <div class="form-group">
-                        <label for="role">I am a... <span class="required">*</span></label>
-                        <select id="role" name="role" required>
-                            <option value="">Select one</option>
-                            <option value="parent">Parent</option>
-                            <option value="young-adult">Young Adult (17-23)</option>
-                            <option value="other">Other</option>
-                        </select>
-                    </div>
-                    
-                    <div class="form-group">
-                        <label for="message">Message <span class="optional">(optional)</span></label>
-                        <textarea id="message" name="message" rows="4" placeholder="Tell us a bit about yourself or your situation..."></textarea>
-                    </div>
-                    
-                    <button type="submit" class="btn btn-primary btn-large btn-full">Send Message</button>
-                </form>
-
-                <!-- Success Message (hidden by default) -->
-                <div id="form-success" class="form-success" hidden>
-                    <div class="success-icon" aria-hidden="true">✓</div>
-                    <h3>Thanks for reaching out!</h3>
-                    <p>We'll be in touch soon. Looking forward to talking with you.</p>
-                </div>
-
-                <!-- Fallback Message (shown when form service not configured) -->
-                <div id="form-fallback" class="form-fallback" hidden>
-                    <div class="fallback-icon" aria-hidden="true">📧</div>
-                    <h3>Almost there!</h3>
-                    <p>Our form service isn't configured yet. Click below to send your info via email instead:</p>
-                    <a id="mailto-link" href="#" class="btn btn-secondary">Open Email</a>
-                </div>
+                <button type="button" class="btn btn-gold" data-open-modal>Get Early Access</button>
             </div>
         </section>
     </main>
 
-    <!-- Footer -->
     <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-brand">
-                    <span class="footer-logo">Gap University</span>
-                    <p>Castle Rock & Castle Pines, Colorado</p>
-                </div>
-                <div class="footer-contact">
-                    <p>Questions? <a href="mailto:hello@gapuniversity.com">hello@gapuniversity.com</a></p>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; <span id="year"></span> Gap University. All rights reserved.</p>
-            </div>
+        <div class="wrap">
+            <p>© 2026 GAP University · Get a Plan · Lone Tree &amp; Castle Pines, Colorado</p>
         </div>
     </footer>
 
+    <div class="modal-root" id="signup-modal" hidden>
+        <div class="modal-backdrop" data-close-modal></div>
+        <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-heading" tabindex="-1">
+            <button type="button" class="modal-close" data-close-modal aria-label="Close signup">×</button>
+            <h2 id="modal-heading">Yes, I'm interested — send me the times and dates.</h2>
+            <form id="signup-form" novalidate>
+                <fieldset class="location-set">
+                    <legend>Location <span class="req">required</span></legend>
+                    <div class="pills">
+                        <label class="pill"><input type="radio" name="location" value="Lone Tree" required> Lone Tree</label>
+                        <label class="pill"><input type="radio" name="location" value="Castle Pines"> Castle Pines</label>
+                        <label class="pill"><input type="radio" name="location" value="Either"> Either</label>
+                    </div>
+                </fieldset>
+                <div class="field">
+                    <label for="name">Name <span class="req">required</span></label>
+                    <input type="text" id="name" name="name" required autocomplete="name">
+                </div>
+                <div class="field">
+                    <label for="email">Email <span class="req">required</span></label>
+                    <input type="email" id="email" name="email" required autocomplete="email">
+                </div>
+                <div class="field-row">
+                    <div class="field">
+                        <label for="phone">Phone <span class="opt">optional</span></label>
+                        <input type="tel" id="phone" name="phone" autocomplete="tel">
+                    </div>
+                    <div class="field">
+                        <label for="note">Question / Note <span class="opt">optional</span></label>
+                        <input type="text" id="note" name="note">
+                    </div>
+                </div>
+                <p class="form-error" id="form-error" hidden></p>
+                <button type="submit" class="btn btn-navy btn-full">Send request</button>
+            </form>
+            <div class="form-done" id="form-success" hidden>
+                <p>You're on the list. We'll send times and dates for your location.</p>
+            </div>
+            <div class="form-done" id="form-fallback" hidden>
+                <p>The live form isn't connected yet. Open this pre-filled email and send it — nothing is stored until you do.</p>
+                <a id="mailto-link" class="btn btn-gold" href="#">Open email to hello@gapuniversity.com</a>
+            </div>
+        </div>
+    </div>
+
     <script src="form.js"></script>
-    <script>
-        // Set current year in footer
-        document.getElementById('year').textContent = new Date().getFullYear();
-    </script>
 </body>
 </html>
